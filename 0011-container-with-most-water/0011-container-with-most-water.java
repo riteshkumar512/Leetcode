@@ -8,7 +8,7 @@ class Solution {
         while(low<high){
             int maxwater=(high-low)* Math.min(height[low],height[high]);
             ans=Math.max(maxwater,ans);
-            if(height[low]>height[high]){
+            if(height[low]>=height[high]){
                 high--;
             }else{
                 low++;
