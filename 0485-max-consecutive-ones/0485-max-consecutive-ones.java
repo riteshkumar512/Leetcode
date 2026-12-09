@@ -7,13 +7,14 @@ class Solution {
         while(i<n){
             if(nums[i]==1){
                 count ++;
-                ans=Math.max(count,ans);
+                
             }
             else{
+                ans=Math.max(count,ans);
                 count=0;
             }
             i++;
         }
-        return ans;
+        return Math.max(count,ans);
     }
 }
