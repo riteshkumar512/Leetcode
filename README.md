@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/riteshkumar512/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/riteshkumar512/Leetcode/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/riteshkumar512/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/riteshkumar512/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0648-replace-words](https://github.com/riteshkumar512/Leetcode/tree/master/0648-replace-words) |
 | [0904-fruit-into-baskets](https://github.com/riteshkumar512/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/riteshkumar512/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/riteshkumar512/Leetcode/tree/master/0125-valid-palindrome) |
 | [0208-implement-trie-prefix-tree](https://github.com/riteshkumar512/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0344-reverse-string](https://github.com/riteshkumar512/Leetcode/tree/master/0344-reverse-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/riteshkumar512/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0648-replace-words](https://github.com/riteshkumar512/Leetcode/tree/master/0648-replace-words) |
 | [0680-valid-palindrome-ii](https://github.com/riteshkumar512/Leetcode/tree/master/0680-valid-palindrome-ii) |
 ## Design
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/riteshkumar512/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/riteshkumar512/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/riteshkumar512/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0713-subarray-product-less-than-k](https://github.com/riteshkumar512/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/riteshkumar512/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/riteshkumar512/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
