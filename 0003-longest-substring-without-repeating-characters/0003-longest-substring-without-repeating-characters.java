@@ -7,15 +7,15 @@ class Solution {
         char ch=s.charAt(r);
         map.put(ch,map.getOrDefault(ch,0)+1);
 
-        if(map.get(ch)>1){
-            ans=Math.max(ans,r-l);
+        // if(map.get(ch)>1){
+        //     ans=Math.max(ans,r-l);
 
             while(map.get(ch)>1){
                 char leftChar=s.charAt(l);
                 map.put(leftChar,map.get(leftChar)-1);
                 l++;
             }
-        }
+        // }
         ans=Math.max(ans,r-l+1);
 
         }
